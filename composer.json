@@ -1,0 +1,27 @@
+{
+    "name": "gesimatic/gesimatic-action-scheduler",
+    "description": "Shared Action Scheduler provider for the Gesimatic plugin ecosystem",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Carmelo Andrés",
+            "email": "info@carmeloandres.com",
+            "homepage": "https://carmeloandres.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "autoloader-suffix": "GesimaticActionScheduler"
+    },
+    "autoload": {
+        "psr-4": {
+            "Gesimatic\\ActionScheduler\\": "includes/"
+        }
+    },
+    "require": {
+        "php": ">=8.0",
+        "woocommerce/action-scheduler": "^3.9"
+    }
+}
